@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RetroStation 2 | Cart</title>
+    <link rel="stylesheet" type="text/css" href="../css_code/c_style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo-container">
+            <img src="../picture/logo1.jpg" alt="PS2 Logo" class="logo-img">
+            <div class="logo">RetroStation 2</div>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html">product</a></li>
+                <li><a href="free-games.html">Free PC Games</a></li>
+                <li><a href="summary.html">Game Summary</a></li>
+                <li><a href="cart.html" class="active">Cart <span id="cart-count">0</span></a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="main-wrapper">
+        <section class="hero-section">
+            <h1>Shopping Cart</h1>
+            <p style="color: #94a3b8; max-width: 800px; margin: 0 auto;">
+                Review the retro items you've added and remove any selections before checkout.
+            </p>
+        </section>
+
+        <div id="cart-items" class="cart-items"></div>
+    </main>
+
+    <script src="cart.js"></script>
+</body>
+</html>
